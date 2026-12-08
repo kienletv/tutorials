@@ -1,5 +1,11 @@
 # KIEN LE TECH · Tutorials
 
+> **Repo này đã chuyển sang [github.com/kienle1819/kienletv](https://github.com/kienle1819/kienletv)** và chỉ còn là bản lưu (chỉ đọc). Bài mới và bản sửa lỗi chỉ có ở repo mới:
+>
+> ```bash
+> git clone https://github.com/kienle1819/kienletv.git tutorials
+> ```
+
 Code và ghi chú thực hành cho các video trên kênh YouTube **KIEN LE TECH** (*Explain Tech. Simply.*).
 
 ## Chủ đề
